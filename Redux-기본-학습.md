@@ -47,24 +47,3 @@ const selectCounterValue = state => state.value
 
 const currentValue = selectCounterValue(store.getState()) // currentValue -> 2
 ```
-
-## [Store](https://ko.redux.js.org/api/store) 자세히 보기
-
-- 전체 상태 트리를 가지는 저장소
-- 몇가지 메서드가 들어있는 객체 NOT CLASS!
-
-### getState()
-
-- 현재 상태 트리 반환
-- Reducer가 마지막으로 반환한 값
-
-### dispatch(action)
-
-- 상태 변화 트리거
-
-### subscribe(listener)
-
-- dispatch가 호출되어 상태가 변경될 때마다 실행될 listener 추가
-- listener 안에서 getState() 호출 가능
-- listener 안에서 dispatch 호출은 무한 루프 가능성있음
-- 구독 해제하는 함수 반환
